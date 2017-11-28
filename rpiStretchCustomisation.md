@@ -13,7 +13,8 @@ Select option 5  - Interfacing options
 Exit raspi-config.
 ```
 
-To talk to the serial port
+To talk to the serial port  
+```
 sudo minicom -b 115200 -o -D /dev/ttyS0
-
+```
 
