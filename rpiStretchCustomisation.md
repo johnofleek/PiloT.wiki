@@ -1,10 +1,9 @@
-First tried from
-
+__Configuration copied from__  
 [www.raspberrypi.org](https://www.raspberrypi.org/documentation/configuration/uart.md)
 
 On the Raspberry pi3 with Stretch
 
-### To Enable the serial port /dev/ttyS0 no console 
+__To enable the serial port /dev/ttyS0 no console__  
 ```
 sudo raspi-config
 Select option 5  - Interfacing options
@@ -13,7 +12,8 @@ Select option 5  - Interfacing options
 Exit raspi-config.
 ```
 
-To talk to the serial port  
+__Talk to the serial port__  
+  
 ```
 sudo minicom -b 115200 -o -D /dev/ttyS0
 ```
