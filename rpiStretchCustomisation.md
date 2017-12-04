@@ -2,7 +2,7 @@ __Configuration copied from__
 [www.raspberrypi.org](https://www.raspberrypi.org/documentation/configuration/uart.md)
 
 ### Raspberry pi3 with Stretch
-The following instructions configure the Raspberry PI OS to enable ttyS0 so that it can communicate with the Pilots hardware UART via the 40 way connector. Note the restrictions on ttyS0 documented in the link above. Note that it is possible to configure the OS such that ttyACM0 is available there is a trade-off with the pi3 built in radio functionality 
+The following instructions configure the Raspberry PI OS to enable ttyS0 so that it can communicate with the Pilots hardware UART via the 40 way connector. Note the restrictions on ttyS0 documented in the link above. Note that it is possible to configure the OS such that ttyAMA0 is available there is a trade-off with the pi3 built in radio functionality 
 
 __Check serial port is disabled__  
 In stretch GUI  
