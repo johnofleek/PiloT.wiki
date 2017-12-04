@@ -19,7 +19,7 @@ Select option 5  - Interfacing options
    then option P6 - Serial
       Would you like login shell to be available over serial 
       <NO>
-      Would you like serial port hardware to be enabled 
+      Would you like the serial port hardware to be enabled 
       <YES> 
 Exit raspi-config.
 ```
@@ -50,7 +50,7 @@ Select option 5  - Interfacing options
    then option P6 - Serial
       Would you like login shell to be available over serial 
       <NO>
-      Would you like serial port hardware to be enabled 
+      Would you like the serial port hardware to be enabled 
       <YES> 
 Exit raspi-config.
 ```
