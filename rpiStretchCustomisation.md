@@ -17,7 +17,10 @@ __To enable the serial port /dev/ttyS0 no console__
 sudo raspi-config
 Select option 5  - Interfacing options
    then option P6 - Serial
-      and select No 
+      Would you like login shell to be available over serial 
+      <NO>
+      Would you like serial port hardware to be enabled 
+      <YES> 
 Exit raspi-config.
 ```
 
@@ -45,7 +48,10 @@ __To enable the serial port /dev/ttyACM0 no console__
 sudo raspi-config
 Select option 5  - Interfacing options
    then option P6 - Serial
-      and select No 
+      Would you like login shell to be available over serial 
+      <NO>
+      Would you like serial port hardware to be enabled 
+      <YES> 
 Exit raspi-config.
 ```
 
