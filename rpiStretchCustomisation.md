@@ -33,7 +33,7 @@ sudo minicom -b 115200 -o -D /dev/ttyS0
   
   
 ### Raspberry pi2 with Stretch
-The following instructions configure the Raspberry PI OS to enable ttyACM so that it can communicate with the Pilots hardware UART via the 40 way connector. 
+The following instructions configure the Raspberry PI OS to enable ttyAMA0 so that it can communicate with the Pilots hardware UART via the 40 way connector. 
 
 __Check serial port is enabled__
 In stretch GUI  
@@ -43,7 +43,7 @@ Preferences > Raspberry Pi Configuration
 Interfaces - check box "Serial: Enabled"
 ```
 
-__To enable the serial port /dev/ttyACM0 no console__  
+__To enable the serial port /dev/ttyAMA0 no console__  
 ```
 sudo raspi-config
 Select option 5  - Interfacing options
@@ -58,5 +58,5 @@ Exit raspi-config.
 __Talk to the serial port__  
   
 ```
-sudo minicom -b 115200 -o -D /dev/ttyACM0
+sudo minicom -b 115200 -o -D /dev/ttyAMA0
 ```
